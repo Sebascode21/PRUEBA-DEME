@@ -1,0 +1,7 @@
+# Carpetas y archivos que no se suben al repositorio
+__MACOSX/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+datos/crudo/
