@@ -1,6 +1,7 @@
 # Análisis de la demanda eléctrica en España (2023–2026) con pandas y SQL
 
 **Autor:** Sebastián Parras
+
 **Contexto:** Prueba individual de la Sesión 03 · Career TechHUB (Cruz Roja × Upgrade Hub)
 
 ## Qué contiene
